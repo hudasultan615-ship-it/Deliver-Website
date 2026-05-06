@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0px;
+    font-family: sans-serif;
+}
+.container{
+    width:90%;
+    max-width: 1140px;
+    margin-inline: auto;
+
+}
+.navbar{
+    display: flex;
+    margin-top: 3px;
+}
+.header{
+    background-color: rgb(122, 193, 197);
+}
+.first-section{
+    background-color: rgb(235, 253, 254);
+}
+
+/* menu items decorations */
+
+.menu-bar{
+    display: flex;
+    gap: 30px;
+    margin-left:150px;
+    list-style-type: none;
+    
+}
+
+.menu-link{
+    text-decoration: none;
+    font-size: 15px;
+    color: black;
+    align-items: center;
+    gap: 5px;
+    display: inline-flex;
+}
+
